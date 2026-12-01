@@ -1,0 +1,1 @@
+Place YOLOv3-Tiny model files here: `yolov3-tiny.cfg`, `yolov3-tiny.weights`, and `coco.names`. Model weights are not included in this repository; obtain the compatible COCO model files from the official Darknet project.
